@@ -1,17 +1,17 @@
 {
   "name": "ecommerce-site",
+  "homepage": "https://neerajyogifonix.github.io/E-Commerce-App-Day-10-12-",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-"deploy": "gh-pages -d build"
-
-  },
+  "dev": "vite --host",
+  "build": "vite build",
+  "lint": "eslint .",
+  "preview": "vite preview",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d dist"
+},
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "axios": "^1.9.0",
@@ -37,3 +37,5 @@
     "vite": "^6.3.1"
   }
 }
+
+
